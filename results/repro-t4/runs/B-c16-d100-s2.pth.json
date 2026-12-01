@@ -1,0 +1,54 @@
+{
+  "batch_size": 512,
+  "c": 16,
+  "command": "/content/mo433-2s2026/mo433/train.py B-c16-d100-s2",
+  "device": "cuda",
+  "environment": {
+    "device": {
+      "cpu": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+      "cpu_count": 2,
+      "cuda": true,
+      "gpu": "Tesla T4",
+      "gpu_mem_gb": 14.6
+    },
+    "git": {
+      "commit": "b8dd3abd39c0f98e4324744341302e654519def6",
+      "dirty": false
+    },
+    "host": "colab",
+    "hostname": "61ac824bcaef",
+    "packages": {
+      "lightly": "1.6.0",
+      "matplotlib": "3.10.0",
+      "numpy": "2.4.6",
+      "pandas": "2.2.3",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.16.3",
+      "timm": "1.0.30",
+      "torch": "2.14.1+cu130",
+      "torchvision": "0.29.1+cu130"
+    },
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "python": "3.13.16"
+  },
+  "epochs": 200,
+  "final_loss": 11.8309,
+  "finished_at": "2026-11-25 03:34:13 +0000",
+  "gpu": "Tesla T4",
+  "gpu_hours": 0.5243,
+  "hidden": 1024,
+  "limit": null,
+  "lr": 0.01,
+  "n_images": 21600,
+  "name": "B-c16-d100-s2",
+  "output": "B-c16-d100-s2.pth",
+  "percent": 100,
+  "row": "B",
+  "seconds": 1887.6,
+  "seed": 2,
+  "skipped_steps": 5,
+  "tuning": false,
+  "warmup_fraction": 0.05,
+  "weight_decay": 0.05,
+  "weights_sha256": "531c989a386944a2f5b6e4672d3c63a756b807d532d1f24bf18062e9f1dc0426"
+}

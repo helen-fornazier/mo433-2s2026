@@ -1,0 +1,876 @@
+{
+  "cells": [
+    {
+      "diff": 0.002057613168723549,
+      "fraction": 0.01,
+      "group": "A-c16",
+      "original": 36.46913580246914,
+      "original_sd": 3.0965681920315005,
+      "probe": "knn",
+      "reproduced": 36.47119341563786,
+      "within_sd": true
+    },
+    {
+      "diff": -0.002057613168723549,
+      "fraction": 0.01,
+      "group": "A-c16",
+      "original": 41.660493827160494,
+      "original_sd": 2.230347798697551,
+      "probe": "linear",
+      "reproduced": 41.65843621399177,
+      "within_sd": true
+    },
+    {
+      "diff": 0.0,
+      "fraction": 0.01,
+      "group": "A-c16",
+      "original": 43.89506172839506,
+      "original_sd": 3.8311744681249666,
+      "probe": "rbf",
+      "reproduced": 43.89506172839506,
+      "within_sd": true
+    },
+    {
+      "diff": 0.0,
+      "fraction": 0.1,
+      "group": "A-c16",
+      "original": 50.25514403292181,
+      "original_sd": 2.0847891575476254,
+      "probe": "knn",
+      "reproduced": 50.25514403292181,
+      "within_sd": true
+    },
+    {
+      "diff": 0.0,
+      "fraction": 0.1,
+      "group": "A-c16",
+      "original": 56.224279835390945,
+      "original_sd": 1.5036661999418044,
+      "probe": "linear",
+      "reproduced": 56.224279835390945,
+      "within_sd": true
+    },
+    {
+      "diff": -0.0020576131687377597,
+      "fraction": 0.1,
+      "group": "A-c16",
+      "original": 58.17489711934157,
+      "original_sd": 2.7434000973040957,
+      "probe": "rbf",
+      "reproduced": 58.172839506172835,
+      "within_sd": true
+    },
+    {
+      "diff": 0.0,
+      "fraction": 0.5,
+      "group": "A-c16",
+      "original": 54.6440329218107,
+      "original_sd": 1.6660435506418378,
+      "probe": "knn",
+      "reproduced": 54.6440329218107,
+      "within_sd": true
+    },
+    {
+      "diff": -0.004115226337447098,
+      "fraction": 0.5,
+      "group": "A-c16",
+      "original": 60.876543209876544,
+      "original_sd": 1.276367982337949,
+      "probe": "linear",
+      "reproduced": 60.8724279835391,
+      "within_sd": true
+    },
+    {
+      "diff": -0.004115226337447098,
+      "fraction": 0.5,
+      "group": "A-c16",
+      "original": 64.85802469135803,
+      "original_sd": 1.75969780109142,
+      "probe": "rbf",
+      "reproduced": 64.85390946502058,
+      "within_sd": true
+    },
+    {
+      "diff": 0.0,
+      "fraction": 1.0,
+      "group": "A-c16",
+      "original": 55.90740740740741,
+      "original_sd": 1.8666997351568297,
+      "probe": "knn",
+      "reproduced": 55.90740740740741,
+      "within_sd": true
+    },
+    {
+      "diff": 0.0,
+      "fraction": 1.0,
+      "group": "A-c16",
+      "original": 61.67901234567901,
+      "original_sd": 1.0014278786151662,
+      "probe": "linear",
+      "reproduced": 61.67901234567901,
+      "within_sd": true
+    },
+    {
+      "diff": 0.006172839506177752,
+      "fraction": 1.0,
+      "group": "A-c16",
+      "original": 64.58024691358024,
+      "original_sd": 1.9742280995200687,
+      "probe": "rbf",
+      "reproduced": 64.58641975308642,
+      "within_sd": true
+    },
+    {
+      "diff": 0.0,
+      "fraction": 0.01,
+      "group": "A-c32",
+      "original": 36.391975308641975,
+      "original_sd": 1.3989716322358507,
+      "probe": "knn",
+      "reproduced": 36.391975308641975,
+      "within_sd": true
+    },
+    {
+      "diff": 0.0,
+      "fraction": 0.01,
+      "group": "A-c32",
+      "original": 41.72530864197531,
+      "original_sd": 1.2990667044835522,
+      "probe": "linear",
+      "reproduced": 41.72530864197531,
+      "within_sd": true
+    },
+    {
+      "diff": 0.0,
+      "fraction": 0.01,
+      "group": "A-c32",
+      "original": 43.33024691358025,
+      "original_sd": 1.3112061414957272,
+      "probe": "rbf",
+      "reproduced": 43.33024691358025,
+      "within_sd": true
+    },
+    {
+      "diff": 0.0,
+      "fraction": 0.1,
+      "group": "A-c32",
+      "original": 51.46604938271605,
+      "original_sd": 1.4861231298310196,
+      "probe": "knn",
+      "reproduced": 51.46604938271605,
+      "within_sd": true
+    },
+    {
+      "diff": 0.0,
+      "fraction": 0.1,
+      "group": "A-c32",
+      "original": 56.99691358024691,
+      "original_sd": 0.7165893026160021,
+      "probe": "linear",
+      "reproduced": 56.99691358024691,
+      "within_sd": true
+    },
+    {
+      "diff": -0.0030864197530817705,
+      "fraction": 0.1,
+      "group": "A-c32",
+      "original": 59.401234567901234,
+      "original_sd": 0.8102283939095255,
+      "probe": "rbf",
+      "reproduced": 59.39814814814815,
+      "within_sd": true
+    },
+    {
+      "diff": 0.0030864197530817705,
+      "fraction": 0.5,
+      "group": "A-c32",
+      "original": 56.67592592592593,
+      "original_sd": 0.8560884984315486,
+      "probe": "knn",
+      "reproduced": 56.67901234567901,
+      "within_sd": true
+    },
+    {
+      "diff": -0.003086419753088876,
+      "fraction": 0.5,
+      "group": "A-c32",
+      "original": 64.32407407407408,
+      "original_sd": 0.2535752581042439,
+      "probe": "linear",
+      "reproduced": 64.32098765432099,
+      "within_sd": true
+    },
+    {
+      "diff": 0.0,
+      "fraction": 0.5,
+      "group": "A-c32",
+      "original": 67.56172839506173,
+      "original_sd": 0.6026537867203503,
+      "probe": "rbf",
+      "reproduced": 67.56172839506173,
+      "within_sd": true
+    },
+    {
+      "diff": 0.0,
+      "fraction": 1.0,
+      "group": "A-c32",
+      "original": 58.601851851851855,
+      "original_sd": 0.694012211164574,
+      "probe": "knn",
+      "reproduced": 58.601851851851855,
+      "within_sd": true
+    },
+    {
+      "diff": 0.0,
+      "fraction": 1.0,
+      "group": "A-c32",
+      "original": 65.81481481481481,
+      "original_sd": 0.5761610809668228,
+      "probe": "linear",
+      "reproduced": 65.81481481481481,
+      "within_sd": true
+    },
+    {
+      "diff": 0.0,
+      "fraction": 1.0,
+      "group": "A-c32",
+      "original": 67.58333333333334,
+      "original_sd": 0.5106882308569454,
+      "probe": "rbf",
+      "reproduced": 67.58333333333334,
+      "within_sd": true
+    },
+    {
+      "diff": -0.518518518518519,
+      "fraction": 0.01,
+      "group": "B-c16-d100",
+      "original": 86.37654320987654,
+      "original_sd": 0.8037975708966897,
+      "probe": "knn",
+      "reproduced": 85.85802469135803,
+      "within_sd": true
+    },
+    {
+      "diff": -0.2633744855967137,
+      "fraction": 0.01,
+      "group": "B-c16-d100",
+      "original": 86.83539094650206,
+      "original_sd": 0.43097296020160525,
+      "probe": "linear",
+      "reproduced": 86.57201646090535,
+      "within_sd": true
+    },
+    {
+      "diff": -0.23868312757201693,
+      "fraction": 0.01,
+      "group": "B-c16-d100",
+      "original": 88.67283950617283,
+      "original_sd": 0.45000381037862275,
+      "probe": "rbf",
+      "reproduced": 88.43415637860082,
+      "within_sd": true
+    },
+    {
+      "diff": -0.14403292181070526,
+      "fraction": 0.1,
+      "group": "B-c16-d100",
+      "original": 91.33744855967079,
+      "original_sd": 0.3130092254019183,
+      "probe": "knn",
+      "reproduced": 91.19341563786008,
+      "within_sd": true
+    },
+    {
+      "diff": -0.07201646090534553,
+      "fraction": 0.1,
+      "group": "B-c16-d100",
+      "original": 91.74279835390946,
+      "original_sd": 0.35530040570761007,
+      "probe": "linear",
+      "reproduced": 91.67078189300412,
+      "within_sd": true
+    },
+    {
+      "diff": 0.17695473251031046,
+      "fraction": 0.1,
+      "group": "B-c16-d100",
+      "original": 92.84156378600822,
+      "original_sd": 0.12252736568690979,
+      "probe": "rbf",
+      "reproduced": 93.01851851851853,
+      "within_sd": false
+    },
+    {
+      "diff": -0.15637860082303234,
+      "fraction": 0.5,
+      "group": "B-c16-d100",
+      "original": 92.61728395061728,
+      "original_sd": 0.1478585131728831,
+      "probe": "knn",
+      "reproduced": 92.46090534979425,
+      "within_sd": false
+    },
+    {
+      "diff": 0.01028806584362485,
+      "fraction": 0.5,
+      "group": "B-c16-d100",
+      "original": 93.73251028806584,
+      "original_sd": 0.11115396978623139,
+      "probe": "linear",
+      "reproduced": 93.74279835390946,
+      "within_sd": true
+    },
+    {
+      "diff": 0.1748971193415514,
+      "fraction": 0.5,
+      "group": "B-c16-d100",
+      "original": 94.13168724279836,
+      "original_sd": 0.09774745445748984,
+      "probe": "rbf",
+      "reproduced": 94.30658436213992,
+      "within_sd": false
+    },
+    {
+      "diff": -0.09876543209877298,
+      "fraction": 1.0,
+      "group": "B-c16-d100",
+      "original": 93.07407407407408,
+      "original_sd": 0.09799078929869133,
+      "probe": "knn",
+      "reproduced": 92.9753086419753,
+      "within_sd": false
+    },
+    {
+      "diff": -0.024691358024696797,
+      "fraction": 1.0,
+      "group": "B-c16-d100",
+      "original": 94.0925925925926,
+      "original_sd": 0.07407407407407618,
+      "probe": "linear",
+      "reproduced": 94.0679012345679,
+      "within_sd": true
+    },
+    {
+      "diff": 0.06790123456789843,
+      "fraction": 1.0,
+      "group": "B-c16-d100",
+      "original": 94.16666666666667,
+      "original_sd": 0.18238625558881977,
+      "probe": "rbf",
+      "reproduced": 94.23456790123457,
+      "within_sd": true
+    },
+    {
+      "diff": 0.20370370370369528,
+      "fraction": 0.01,
+      "group": "B-c32-d100",
+      "original": 87.34567901234568,
+      "original_sd": 0.8229115117652133,
+      "probe": "knn",
+      "reproduced": 87.54938271604938,
+      "within_sd": true
+    },
+    {
+      "diff": 0.5123456790123413,
+      "fraction": 0.01,
+      "group": "B-c32-d100",
+      "original": 88.7932098765432,
+      "original_sd": 0.7115948072033508,
+      "probe": "linear",
+      "reproduced": 89.30555555555554,
+      "within_sd": true
+    },
+    {
+      "diff": 0.35493827160495073,
+      "fraction": 0.01,
+      "group": "B-c32-d100",
+      "original": 89.73765432098764,
+      "original_sd": 0.4230039330657744,
+      "probe": "rbf",
+      "reproduced": 90.0925925925926,
+      "within_sd": true
+    },
+    {
+      "diff": -0.07716049382715084,
+      "fraction": 0.1,
+      "group": "B-c32-d100",
+      "original": 92.5,
+      "original_sd": 0.23599307143813347,
+      "probe": "knn",
+      "reproduced": 92.42283950617285,
+      "within_sd": true
+    },
+    {
+      "diff": 0.2253086419753032,
+      "fraction": 0.1,
+      "group": "B-c32-d100",
+      "original": 91.74382716049382,
+      "original_sd": 0.42023846301581613,
+      "probe": "linear",
+      "reproduced": 91.96913580246913,
+      "within_sd": true
+    },
+    {
+      "diff": 0.08024691358025393,
+      "fraction": 0.1,
+      "group": "B-c32-d100",
+      "original": 93.7932098765432,
+      "original_sd": 0.4012013281578129,
+      "probe": "rbf",
+      "reproduced": 93.87345679012346,
+      "within_sd": true
+    },
+    {
+      "diff": -0.3240740740740762,
+      "fraction": 0.5,
+      "group": "B-c32-d100",
+      "original": 93.67592592592592,
+      "original_sd": 0.19519256434150367,
+      "probe": "knn",
+      "reproduced": 93.35185185185185,
+      "within_sd": false
+    },
+    {
+      "diff": -0.018518518518533256,
+      "fraction": 0.5,
+      "group": "B-c32-d100",
+      "original": 94.42901234567903,
+      "original_sd": 0.421542120656859,
+      "probe": "linear",
+      "reproduced": 94.4104938271605,
+      "within_sd": true
+    },
+    {
+      "diff": -0.003086419753088876,
+      "fraction": 0.5,
+      "group": "B-c32-d100",
+      "original": 94.91358024691358,
+      "original_sd": 0.36187794489997543,
+      "probe": "rbf",
+      "reproduced": 94.9104938271605,
+      "within_sd": true
+    },
+    {
+      "diff": -0.07407407407406197,
+      "fraction": 1.0,
+      "group": "B-c32-d100",
+      "original": 93.97222222222221,
+      "original_sd": 0.3797425306372207,
+      "probe": "knn",
+      "reproduced": 93.89814814814815,
+      "within_sd": true
+    },
+    {
+      "diff": 0.2037037037037237,
+      "fraction": 1.0,
+      "group": "B-c32-d100",
+      "original": 94.91666666666666,
+      "original_sd": 0.6416339310766802,
+      "probe": "linear",
+      "reproduced": 95.12037037037038,
+      "within_sd": true
+    },
+    {
+      "diff": -0.17592592592592382,
+      "fraction": 1.0,
+      "group": "B-c32-d100",
+      "original": 94.90740740740742,
+      "original_sd": 0.5499719409228758,
+      "probe": "rbf",
+      "reproduced": 94.7314814814815,
+      "within_sd": true
+    },
+    {
+      "diff": 0.46502057613169256,
+      "fraction": 0.01,
+      "group": "C-c16-d100",
+      "original": 86.440329218107,
+      "original_sd": 0.6037560885146678,
+      "probe": "knn",
+      "reproduced": 86.90534979423869,
+      "within_sd": true
+    },
+    {
+      "diff": 0.2510288065843582,
+      "fraction": 0.01,
+      "group": "C-c16-d100",
+      "original": 90.35390946502058,
+      "original_sd": 0.9699021896988785,
+      "probe": "linear",
+      "reproduced": 90.60493827160494,
+      "within_sd": true
+    },
+    {
+      "diff": 0.12551440329218622,
+      "fraction": 0.01,
+      "group": "C-c16-d100",
+      "original": 91.03703703703702,
+      "original_sd": 0.3552467795046478,
+      "probe": "rbf",
+      "reproduced": 91.16255144032921,
+      "within_sd": true
+    },
+    {
+      "diff": 0.26954732510287727,
+      "fraction": 0.1,
+      "group": "C-c16-d100",
+      "original": 93.54526748971193,
+      "original_sd": 0.2101486979080143,
+      "probe": "knn",
+      "reproduced": 93.81481481481481,
+      "within_sd": false
+    },
+    {
+      "diff": 0.158436213991763,
+      "fraction": 0.1,
+      "group": "C-c16-d100",
+      "original": 95.2880658436214,
+      "original_sd": 0.21478909311026026,
+      "probe": "linear",
+      "reproduced": 95.44650205761316,
+      "within_sd": true
+    },
+    {
+      "diff": 0.05761316872427358,
+      "fraction": 0.1,
+      "group": "C-c16-d100",
+      "original": 96.05555555555556,
+      "original_sd": 0.2005222947009993,
+      "probe": "rbf",
+      "reproduced": 96.11316872427983,
+      "within_sd": true
+    },
+    {
+      "diff": 0.07407407407406197,
+      "fraction": 0.5,
+      "group": "C-c16-d100",
+      "original": 95.440329218107,
+      "original_sd": 0.23927219065820046,
+      "probe": "knn",
+      "reproduced": 95.51440329218106,
+      "within_sd": true
+    },
+    {
+      "diff": 0.1666666666666714,
+      "fraction": 0.5,
+      "group": "C-c16-d100",
+      "original": 96.82098765432099,
+      "original_sd": 0.06866850451014554,
+      "probe": "linear",
+      "reproduced": 96.98765432098766,
+      "within_sd": false
+    },
+    {
+      "diff": 0.034979423868307435,
+      "fraction": 0.5,
+      "group": "C-c16-d100",
+      "original": 97.39300411522635,
+      "original_sd": 0.14096527465023578,
+      "probe": "rbf",
+      "reproduced": 97.42798353909465,
+      "within_sd": true
+    },
+    {
+      "diff": 0.17901234567899849,
+      "fraction": 1.0,
+      "group": "C-c16-d100",
+      "original": 96.01234567901236,
+      "original_sd": 0.2039840943439213,
+      "probe": "knn",
+      "reproduced": 96.19135802469135,
+      "within_sd": true
+    },
+    {
+      "diff": 0.17901234567899849,
+      "fraction": 1.0,
+      "group": "C-c16-d100",
+      "original": 97.17901234567903,
+      "original_sd": 0.08350462505227137,
+      "probe": "linear",
+      "reproduced": 97.35802469135803,
+      "within_sd": false
+    },
+    {
+      "diff": 0.049382716049393593,
+      "fraction": 1.0,
+      "group": "C-c16-d100",
+      "original": 97.33333333333333,
+      "original_sd": 0.20030840419244167,
+      "probe": "rbf",
+      "reproduced": 97.38271604938272,
+      "within_sd": true
+    },
+    {
+      "diff": 0.16049382716049365,
+      "fraction": 0.01,
+      "group": "C-c32-d100",
+      "original": 87.01234567901236,
+      "original_sd": 0.43377101458668516,
+      "probe": "knn",
+      "reproduced": 87.17283950617285,
+      "within_sd": true
+    },
+    {
+      "diff": 0.3425925925925952,
+      "fraction": 0.01,
+      "group": "C-c32-d100",
+      "original": 90.75617283950618,
+      "original_sd": 0.6778300593746693,
+      "probe": "linear",
+      "reproduced": 91.09876543209877,
+      "within_sd": true
+    },
+    {
+      "diff": -0.18209876543210157,
+      "fraction": 0.01,
+      "group": "C-c32-d100",
+      "original": 91.79938271604938,
+      "original_sd": 0.34811202859652635,
+      "probe": "rbf",
+      "reproduced": 91.61728395061728,
+      "within_sd": true
+    },
+    {
+      "diff": -0.07407407407407618,
+      "fraction": 0.1,
+      "group": "C-c32-d100",
+      "original": 94.3888888888889,
+      "original_sd": 0.09799078929868435,
+      "probe": "knn",
+      "reproduced": 94.31481481481482,
+      "within_sd": true
+    },
+    {
+      "diff": 0.12037037037036669,
+      "fraction": 0.1,
+      "group": "C-c32-d100",
+      "original": 95.29012345679013,
+      "original_sd": 0.5104755397025961,
+      "probe": "linear",
+      "reproduced": 95.4104938271605,
+      "within_sd": true
+    },
+    {
+      "diff": -0.08024691358025393,
+      "fraction": 0.1,
+      "group": "C-c32-d100",
+      "original": 96.5462962962963,
+      "original_sd": 0.12213801813216013,
+      "probe": "rbf",
+      "reproduced": 96.46604938271605,
+      "within_sd": true
+    },
+    {
+      "diff": 0.1296296296296191,
+      "fraction": 0.5,
+      "group": "C-c32-d100",
+      "original": 95.85802469135803,
+      "original_sd": 0.14565808596298965,
+      "probe": "knn",
+      "reproduced": 95.98765432098764,
+      "within_sd": true
+    },
+    {
+      "diff": -0.08641975308641747,
+      "fraction": 0.5,
+      "group": "C-c32-d100",
+      "original": 97.02777777777777,
+      "original_sd": 0.13895060357262232,
+      "probe": "linear",
+      "reproduced": 96.94135802469135,
+      "within_sd": true
+    },
+    {
+      "diff": -0.02160493827162213,
+      "fraction": 0.5,
+      "group": "C-c32-d100",
+      "original": 97.71296296296298,
+      "original_sd": 0.15614965913950443,
+      "probe": "rbf",
+      "reproduced": 97.69135802469135,
+      "within_sd": true
+    },
+    {
+      "diff": 0.21296296296297612,
+      "fraction": 1.0,
+      "group": "C-c32-d100",
+      "original": 96.34259259259258,
+      "original_sd": 0.06547285010986738,
+      "probe": "knn",
+      "reproduced": 96.55555555555556,
+      "within_sd": false
+    },
+    {
+      "diff": -0.04629629629629051,
+      "fraction": 1.0,
+      "group": "C-c32-d100",
+      "original": 97.51851851851852,
+      "original_sd": 0.1047565601757878,
+      "probe": "linear",
+      "reproduced": 97.47222222222223,
+      "within_sd": true
+    },
+    {
+      "diff": -0.09259259259259522,
+      "fraction": 1.0,
+      "group": "C-c32-d100",
+      "original": 97.73148148148148,
+      "original_sd": 0.11785113019775122,
+      "probe": "rbf",
+      "reproduced": 97.63888888888889,
+      "within_sd": true
+    },
+    {
+      "diff": -0.030864197530860338,
+      "fraction": 0.01,
+      "group": "D",
+      "original": 85.19753086419753,
+      "original_sd": 0.768090763002872,
+      "probe": "knn",
+      "reproduced": 85.16666666666667,
+      "within_sd": true
+    },
+    {
+      "diff": 0.006172839506177752,
+      "fraction": 0.01,
+      "group": "D",
+      "original": 89.77777777777777,
+      "original_sd": 0.8680030848339264,
+      "probe": "linear",
+      "reproduced": 89.78395061728395,
+      "within_sd": true
+    },
+    {
+      "diff": 0.012345679012355504,
+      "fraction": 0.01,
+      "group": "D",
+      "original": 91.58641975308642,
+      "original_sd": 0.4280676159897777,
+      "probe": "rbf",
+      "reproduced": 91.59876543209877,
+      "within_sd": true
+    },
+    {
+      "diff": 0.006172839506163541,
+      "fraction": 0.1,
+      "group": "D",
+      "original": 92.9320987654321,
+      "original_sd": 0.3981840351325935,
+      "probe": "knn",
+      "reproduced": 92.93827160493827,
+      "within_sd": true
+    },
+    {
+      "diff": -0.024691358024696797,
+      "fraction": 0.1,
+      "group": "D",
+      "original": 94.1358024691358,
+      "original_sd": 0.511973686166511,
+      "probe": "linear",
+      "reproduced": 94.1111111111111,
+      "within_sd": true
+    },
+    {
+      "diff": 0.006172839506177752,
+      "fraction": 0.1,
+      "group": "D",
+      "original": 96.11728395061728,
+      "original_sd": 0.25548397637746684,
+      "probe": "rbf",
+      "reproduced": 96.12345679012346,
+      "within_sd": true
+    },
+    {
+      "diff": 0.00617283950614933,
+      "fraction": 0.5,
+      "group": "D",
+      "original": 95.11111111111113,
+      "original_sd": 0.06676946806414985,
+      "probe": "knn",
+      "reproduced": 95.11728395061728,
+      "within_sd": true
+    },
+    {
+      "diff": 0.0,
+      "fraction": 0.5,
+      "group": "D",
+      "original": 96.31481481481482,
+      "original_sd": 0.09622504486494037,
+      "probe": "linear",
+      "reproduced": 96.31481481481482,
+      "within_sd": true
+    },
+    {
+      "diff": -0.012345679012341293,
+      "fraction": 0.5,
+      "group": "D",
+      "original": 97.43827160493827,
+      "original_sd": 0.04276668660664016,
+      "probe": "rbf",
+      "reproduced": 97.42592592592592,
+      "within_sd": true
+    },
+    {
+      "diff": 0.0,
+      "fraction": 1.0,
+      "group": "D",
+      "original": 95.75925925925925,
+      "original_sd": NaN,
+      "probe": "knn",
+      "reproduced": 95.75925925925925,
+      "within_sd": true
+    },
+    {
+      "diff": 0.0,
+      "fraction": 1.0,
+      "group": "D",
+      "original": 97.20370370370371,
+      "original_sd": NaN,
+      "probe": "linear",
+      "reproduced": 97.20370370370371,
+      "within_sd": true
+    },
+    {
+      "diff": 0.0,
+      "fraction": 1.0,
+      "group": "D",
+      "original": 97.61111111111111,
+      "original_sd": NaN,
+      "probe": "rbf",
+      "reproduced": 97.61111111111111,
+      "within_sd": true
+    }
+  ],
+  "cells_within_sd": 75,
+  "encoders": [
+    "A-c16-s0",
+    "A-c16-s1",
+    "A-c16-s2",
+    "A-c32-s0",
+    "A-c32-s1",
+    "B-c16-d50-s0",
+    "B-c16-d50-s1",
+    "B-c16-d50-s2",
+    "B-c16-d100-s0",
+    "B-c16-d100-s1",
+    "B-c16-d100-s2",
+    "B-c32-d50-s0",
+    "B-c32-d50-s1",
+    "B-c32-d100-s0",
+    "B-c32-d100-s1",
+    "C-c16-d50-s0",
+    "C-c16-d50-s1",
+    "C-c16-d50-s2",
+    "C-c16-d100-s0",
+    "C-c16-d100-s1",
+    "C-c16-d100-s2",
+    "C-c32-d50-s0",
+    "C-c32-d50-s1",
+    "C-c32-d100-s0",
+    "C-c32-d100-s1",
+    "D"
+  ],
+  "max_abs_diff": 0.518518518518519,
+  "mean_abs_diff": 0.09397658240250847,
+  "n_cells": 84
+}

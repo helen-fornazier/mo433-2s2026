@@ -32,6 +32,9 @@ report's tables and figures are written to `$REPORT/tables` and `$REPORT/figures
 supplementary analyses, teacher and student info, labeled-subset summary and dataset
 statistics. Every number of the report can be checked there without running anything; the
 pipeline never reads it.
+`results/repro-t4/` holds the same kind of outputs from the rerun of the trainings on a T4
+(probes, sanity checks, training logs, the rerun's own SVM cross-validation and
+`repro_compare.json`), quoted in report Sec. 5.5.
 
 Naming used throughout: an encoder instance is `<row>-c<width>-d<percent>-s<seed>`, e.g.
 `B-c16-d100-s0` is row B, width c=16, trained on 100% of the unlabeled training images, seed 0;
@@ -109,6 +112,9 @@ clean clone and compared). The trainings are seeded, but cuDNN kernels are not b
 deterministic, so a rerun with the same seed differs slightly. `make repro-compare D=<rerun>
 REF=<original>` compares every cell of the main results table of a rerun with the original,
 relative to the original seed-to-seed spread, and writes `<rerun>/repro_compare.json`.
+For the T4 rerun of report Sec. 5.5, the cross-validation of `svm_hparams` picked a different
+RBF `C` (a statistical tie); since `probe` stops on a mismatch, the rerun used the original
+`svm_hparams.json` and kept its own as `svm_hparams_rerun-cv.json`.
 
 ## Pipeline steps
 

@@ -1,0 +1,28 @@
+{
+  "device": {
+    "cpu": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+    "cpu_count": 2,
+    "cuda": true,
+    "gpu": "Tesla T4",
+    "gpu_mem_gb": 14.6
+  },
+  "git": {
+    "commit": "b8dd3abd39c0f98e4324744341302e654519def6",
+    "dirty": false
+  },
+  "host": "colab",
+  "hostname": "e4d468735ab6",
+  "packages": {
+    "lightly": "1.6.0",
+    "matplotlib": "3.10.0",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.16.3",
+    "timm": "1.0.30",
+    "torch": "2.14.1+cu130",
+    "torchvision": "0.29.1+cu130"
+  },
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "python": "3.13.16"
+}
