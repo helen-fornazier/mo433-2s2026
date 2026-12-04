@@ -380,8 +380,8 @@ def table_collapse_per_run(checks: list, logs: dict) -> str:
                     f"{r['embedding_std']:.3f} & {r['kmeans_nmi']:.3f} & {verdict} \\\\")
     caption = ("Collapse check of every trained encoder (20 runs): final training loss, k-NN "
                "accuracy at 100\\% labels, mean per-dimension s.d.\\ of the L2-normalized test "
-               "embeddings, and k-means NMI on the test split. Verdict by the criterion fixed "
-               "before the main runs (\\cref{sec:res-sanity}).")
+               "embeddings (Emb.\\ s.d.), and k-means NMI on the test split. Verdict by the "
+               "criterion fixed before the main runs (\\cref{sec:res-sanity}).")
     return longtable("@{}l c c c c c@{}", caption, "tab:collapse-per-run",
                      "Run & Final loss & k-NN acc.\\ (\\%) & Emb.\\ s.d. & NMI & Verdict", 6, body)
 
