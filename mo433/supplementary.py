@@ -6,8 +6,8 @@
    SVM of each main C run (100% of the unlabeled data) and of D is fitted on the same labeled
    subset, exactly as in the probes; for every (run, fraction, draw) we count the test images
    that only C classifies correctly and those that only D does, and apply the exact McNemar test
-   (two-sided binomial test on these discordant pairs). At 100% there is one subset, so one
-   test per run.
+   (two-sided binomial test on these discordant pairs), at every label fraction. At 100% there
+   is one subset, so one test per run.
 2. How closely C imitates the teacher: the final distillation loss of every main C run is
    1 - cos, so 1 - loss is the mean cosine between projected student and teacher features.
 3. Transient loss spikes during training (report Sec. 8): a spike is an epoch, after the
@@ -30,7 +30,7 @@ from mo433.io import banner, data_dir, load_pickle, save_json, write_meta
 from mo433.train import main_runs
 
 SPIKE_RISE = 0.25
-FRACTIONS = (0.01, 1.0)
+FRACTIONS = config.LABEL_FRACTIONS
 
 
 def linear_predictions(root, encoder: str, y_train, idx_sets: dict) -> dict:
