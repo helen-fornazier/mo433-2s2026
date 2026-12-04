@@ -127,7 +127,7 @@ module of their own.
 | E1 | `dataset` | `dataset` | `eurosat/` (image and label arrays), `splits/` (file lists) | Sec. 5.1 |
 | E1b | `data_stats` | `stats` | `eurosat/stats.json` | Sec. 5.1 |
 | E2 | `split` | `split` | `split_idx.pkl` | Sec. 5.1 |
-| E3 | `label_subsets` | `label-subsets` | `label_subsets.pkl` | Sec. 4, Tab. "Labeled subsets" |
+| E3 | `label_subsets` | `label-subsets` | `label_subsets.pkl` | Sec. 4; Sec. 5.1, Tab. "Labeled subsets" |
 | E4 | `unlabeled_subsets` | `unlabeled-subsets` | `unlab_idx_100.pkl`, `unlab_idx_50.pkl` | Sec. 6.5 |
 | E5 | `views_preview` | `views-preview` | `figures/views_preview.png` | — |
 | E6 | `views` | `views` | `views_K10.npy` | Sec. 5.1 |
